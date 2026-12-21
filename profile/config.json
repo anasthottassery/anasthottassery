@@ -1,0 +1,29 @@
+{
+  "username": "anasthottassery",
+  "name": "MD.AT",
+  "fullName": "Anas Thottassery",
+  "role": "Software developer",
+  "location": "Kerala, India",
+  "branch": "Anas",
+  "avatar": "portrait.png",
+  "crop": [0.093, 0.083, 0.667],
+  "about": [
+    ["Dec 2026", "Stream Mac audio to an iPhone with Relay"],
+    ["Dec 2026", "Explore Swift and local network protocols"],
+    ["May 2026", "Map indoor routes with ARCore"],
+    ["Oct 2022", "Create my GitHub profile README"]
+  ],
+  "stack": ["Swift","Kotlin","Python","Java","C","JavaScript","React","Next.js","Node.js","MongoDB","Git","Linux","Apple","Android","Arduino","Raspberry Pi"],
+  "projects": [
+    ["Relay","https://github.com/anasthottassery/relay","Pair a Mac and iPhone over Wi-Fi to listen to Mac audio on the phone.","Swift","#F05138",["iOS","macOS","Audio"]],
+    ["Indoor-Navigation-System","https://github.com/anasthottassery/Indoor-Navigation-System","Map a room and follow AR arrows to a destination indoors.","Kotlin","#A97BFF",["ARCore","Android"]],
+    ["Scorecast","https://github.com/anasthottassery/scorecast","Update scores from an admin panel and show them on a projector.","JavaScript","#F1E05A",["React","Vite"]],
+    ["Portfolio","https://github.com/anasthottassery/portfolio","Browse my projects and the tools I use to build them.","JavaScript","#F1E05A",["Next.js","React"]]
+  ],
+  "links": [
+    ["Instagram","https://instagram.com/anas.nazz"],
+    ["GitHub","https://github.com/anasthottassery"],
+    ["LinkedIn","https://www.linkedin.com/in/anasthottassery/"],
+    ["Email","mailto:thottassery.anas@gmail.com"]
+  ]
+}

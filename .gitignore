@@ -1,0 +1,7 @@
+node_modules/
+profile/data/
+.DS_Store
+
+# Keep original photos local. The cards use the cutout in profile/portrait.png.
+/profile/avatar.jpg
+/profile/avatar.png

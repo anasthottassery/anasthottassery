@@ -1,79 +1,39 @@
-<h1 align="center">Hi 👋, I'm Anas Thottassery</h1>
-
-<h3 align="center">
-B.Tech Computer Science & Engineering Student · Software Developer · Security Enthusiast
-</h3>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=anasthottassery&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img width="100%" src="profile/cards/header-light.svg" alt="MD.AT · Anas Thottassery · Software developer · Kerala, India"></picture>
 </p>
 
----
-
-<table>
-  <tr>
-    <td width="60%" valign="middle">
-
-### 👨‍💻 About Me
-
-* 🎓 B.Tech Computer Science & Engineering student
-* 💻 Software developer
-* 🔐 Certified Penetration Tester
-* 🚀 Currently building **Relay**
-* 🌱 Exploring **Swift, networking & systems development**
-* ☕ I enjoy building things and understanding how they work
-
-    </td>
-
-    <td width="40%" align="center">
-      <img src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" width="300" alt="Coding animation"/>
-    </td>
-  </tr>
-
-</table>
-
----
-
-### 🚀 Currently Building
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=swift,apple" height="42" alt="Swift and Apple"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Dec 2026 Stream Mac audio to an iPhone with Relay. Dec 2026 Explore Swift and local network protocols. May 2026 Map indoor routes with ARCore. Oct 2022 Create my GitHub profile README"></picture>
 </p>
 
-**Relay** — A real-time device-to-device communication project exploring Bluetooth, Wi-Fi, networking, and transport-layer design.
-
----
-
-### 🛠️ Languages & Tools
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,swift,java,python,js,react,git,apple,arduino,raspberrypi,linux&perline=6" alt="Languages and Tools"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" src="profile/cards/stack-light.svg" alt="Swift, Kotlin, Python, Java, C, JavaScript, React, Next.js, Node.js, MongoDB, Git, Linux, Apple, Android, Arduino, Raspberry Pi"></picture>
 </p>
 
----
-
-### 🔗 Connect With Me
-
 <p align="center">
-  <a href="https://anasthottassery.github.io/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=googlechrome" width="42" alt="Portfolio"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/anasthottassery/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:thottassery.anas@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" width="42" alt="Email"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/anasthottassery" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub"/>
-  </a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Sample data. Commits 321, PRs 23, Issues 8, Stars 14, Repos 10"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Sample data. Languages by bytes. Swift 36%, JavaScript 24%, Kotlin 17%, Python 12%, C 7%, Other 4%"></picture>
 </p>
 
----
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Sample data. Contributions 594 2025-01-01 - 2025-12-31. Current streak 3 2025-12-28 - 2025-12-30. Longest streak 24 2025-05-09 - 2025-06-01"></picture>
+</p>
 
 <p align="center">
-  <i>Build. Break. Understand. Rebuild.</i>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img width="100%" src="profile/cards/projects-light.svg" alt="Projects"></picture>
+</p>
+
+<p align="center">
+<a href="https://github.com/anasthottassery/relay"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg"><img width="49%" src="profile/cards/project-0-light.svg" alt="Relay. Pair a Mac and iPhone over Wi-Fi to listen to Mac audio on the phone. Swift"></picture></a> <a href="https://github.com/anasthottassery/Indoor-Navigation-System"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img width="49%" src="profile/cards/project-1-light.svg" alt="Indoor-Navigation-System. Map a room and follow AR arrows to a destination indoors. Kotlin"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/anasthottassery/scorecast"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img width="49%" src="profile/cards/project-2-light.svg" alt="Scorecast. Update scores from an admin panel and show them on a projector. JavaScript"></picture></a> <a href="https://github.com/anasthottassery/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img width="49%" src="profile/cards/project-3-light.svg" alt="Portfolio. Browse my projects and the tools I use to build them. JavaScript"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://instagram.com/anas.nazz"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg"><img width="23%" src="profile/cards/link-0-light.svg" alt="Instagram"></picture></a> <a href="https://github.com/anasthottassery"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img width="23%" src="profile/cards/link-1-light.svg" alt="GitHub"></picture></a> <a href="https://www.linkedin.com/in/anasthottassery/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img width="23%" src="profile/cards/link-2-light.svg" alt="LinkedIn"></picture></a> <a href="mailto:thottassery.anas@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img width="23%" src="profile/cards/link-3-light.svg" alt="Email"></picture></a>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img width="100%" src="profile/cards/footer-light.svg" alt="git push origin Anas — Everything up-to-date"></picture>
 </p>

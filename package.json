@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node profile/render.mjs",
+    "fetch": "node profile/fetch.mjs",
+    "preview": "node profile/preview.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.34.5",
+    "simple-icons": "14.15.0",
+    "subset-font": "2.10.0"
+  }
+}
