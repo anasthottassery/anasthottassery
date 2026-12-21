@@ -63,7 +63,7 @@ B.Tech Computer Science & Engineering Student · Software Developer · Security 
     <img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn"/>
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="mailto:YOUR_CURRENT_EMAIL">
+  <a href="mailto:thottassery.anas@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" width="42" alt="Email"/>
   </a>
   &nbsp;&nbsp;&nbsp;
