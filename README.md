@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 256 2025-12-21 - 2026-12-24. Current streak 0 No active days. Longest streak 5 2026-08-27 - 2026-08-31"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 256 2025-12-21 - 2026-12-25. Current streak 0 No active days. Longest streak 5 2026-08-27 - 2026-08-31"></picture>
 </p>
 
 <p align="center">
